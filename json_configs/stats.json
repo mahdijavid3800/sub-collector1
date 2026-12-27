@@ -2,14 +2,13 @@
   "sources_total": 1,
   "sources_ok": 1,
   "sources_failed": 0,
-  "raw_links": 27,
-  "invalid_links": 3,
+  "raw_links": 68,
+  "invalid_links": 0,
   "duplicates_removed": 0,
-  "total": 24,
+  "total": 68,
   "by_protocol": {
-    "trojan": 12,
-    "vless": 12
+    "vless": 68
   },
-  "xray_nodes_in_final_sub": 24,
-  "generated_at_utc": "2026-12-27T05:20:56Z"
+  "xray_nodes_in_final_sub": 68,
+  "generated_at_utc": "2026-12-27T12:33:52Z"
 }
