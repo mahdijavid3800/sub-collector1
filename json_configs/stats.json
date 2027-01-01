@@ -2,13 +2,13 @@
   "sources_total": 1,
   "sources_ok": 1,
   "sources_failed": 0,
-  "raw_links": 60,
+  "raw_links": 68,
   "invalid_links": 0,
   "duplicates_removed": 0,
-  "total": 60,
+  "total": 68,
   "by_protocol": {
-    "vless": 60
+    "vless": 68
   },
-  "xray_nodes_in_final_sub": 60,
-  "generated_at_utc": "2026-12-31T19:08:36Z"
+  "xray_nodes_in_final_sub": 68,
+  "generated_at_utc": "2027-01-01T00:59:58Z"
 }
