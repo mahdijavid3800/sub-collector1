@@ -39,7 +39,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/hxIxpREEagv4ysgo6t?ed=2560",
+          "path": "/KuL8eLvSFdiIzF6dG8?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -59,7 +59,7 @@
       "protocol": "vless",
       "settings": {
         "address": "creativecommons.org",
-        "port": 2087,
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -67,7 +67,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/FxzIgSDbiH97wgDaB8?ed=2560",
+          "path": "/smOuLDYorJ3ypwQW9S?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -87,7 +87,7 @@
       "protocol": "vless",
       "settings": {
         "address": "sky.rethinkdns.com",
-        "port": 443,
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -95,7 +95,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/JTCzHlWP6sBJcYyOBB?ed=2560",
+          "path": "/s1jFpG9QNhhjqKmMVv?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -115,7 +115,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.speedtest.net",
-        "port": 2083,
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -123,7 +123,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/ydIKlWObyTPMZ8TlzO?ed=2560",
+          "path": "/b6FTOXFdw5HN4iRraV?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -143,7 +143,7 @@
       "protocol": "vless",
       "settings": {
         "address": "cloudflare.dev",
-        "port": 8443,
+        "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -151,7 +151,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/wcqWeuT89Xc6SBC39D?ed=2560",
+          "path": "/ClQT1TcnjN49PGPhHO?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -171,7 +171,7 @@
       "protocol": "vless",
       "settings": {
         "address": "singapore.com",
-        "port": 2087,
+        "port": 8443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -179,7 +179,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/uG3uAidHtu8jkWZEZB?ed=2560",
+          "path": "/7icc2NjFwMnV6N7G9q?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -207,7 +207,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/XbelurjlM4cqb0l4Qz?ed=2560",
+          "path": "/UIjYgULQ4EX5wGZyvE?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -227,7 +227,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.visa.com",
-        "port": 8443,
+        "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -235,7 +235,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/gzjba2xk87L4GR3QOB?ed=2560",
+          "path": "/Fkn1r1SZ6nVbTPYU5r?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -255,7 +255,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.wto.org",
-        "port": 2096,
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -263,7 +263,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/yT0uziaBbc4huOJueA?ed=2560",
+          "path": "/zZ748JfxwcAAmXKzxT?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -291,7 +291,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/1iIUVzw05r3jsjJ9Vf?ed=2560",
+          "path": "/UZ0PiwcOFJkZnWaQwW?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -311,7 +311,7 @@
       "protocol": "vless",
       "settings": {
         "address": "chatgpt.com",
-        "port": 2096,
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -319,7 +319,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/PKBNKtFkpI7KtlyTJG?ed=2560",
+          "path": "/MDcJgpprKaxSePQNUI?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -339,7 +339,7 @@
       "protocol": "vless",
       "settings": {
         "address": "medium.com",
-        "port": 443,
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -347,7 +347,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/ZGeHQ7ic65uBE5kVop?ed=2560",
+          "path": "/AKBaGPB9Ee7xUzWr8E?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -367,7 +367,7 @@
       "protocol": "vless",
       "settings": {
         "address": "lb.nscl.ir",
-        "port": 2053,
+        "port": 8443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -375,7 +375,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/ODcLocqmTjMT6hZu8K?ed=2560",
+          "path": "/1IoegosnsPYJDddfHH?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -395,7 +395,7 @@
       "protocol": "vless",
       "settings": {
         "address": "nodejs.org",
-        "port": 443,
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -403,7 +403,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/PLnrhbR6HWrzreQgri?ed=2560",
+          "path": "/T6h6ic8h07jKnAap4s?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -423,7 +423,7 @@
       "protocol": "vless",
       "settings": {
         "address": "linkerd.io",
-        "port": 2083,
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -431,7 +431,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/T3R8jvN75HSJDIoDoU?ed=2560",
+          "path": "/weXKg6T1PhqwCFRo6T?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -451,7 +451,7 @@
       "protocol": "vless",
       "settings": {
         "address": "harbor.io",
-        "port": 8443,
+        "port": 2096,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -459,7 +459,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/EsgwNZVlvfdxBRzl9q?ed=2560",
+          "path": "/4t9EcfW53HTHHa4giR?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -479,7 +479,7 @@
       "protocol": "vless",
       "settings": {
         "address": "npmjs.com",
-        "port": 2096,
+        "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -487,7 +487,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/qZyxwpc7TEtRy1Q6dj?ed=2560",
+          "path": "/mQ8gzSXjSgoD1FElTx?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -507,7 +507,7 @@
       "protocol": "vless",
       "settings": {
         "address": "csgo.com",
-        "port": 2053,
+        "port": 8443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -515,7 +515,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/XPbmxnoifsgdjNwtNv?ed=2560",
+          "path": "/MjoN8aj3RelmoGp18p?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -535,7 +535,7 @@
       "protocol": "vless",
       "settings": {
         "address": "fbi.gov",
-        "port": 2096,
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -543,7 +543,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/xLkKFBFlOTEuIRMYTX?ed=2560",
+          "path": "/6VWHZcpCJ32kVWj271?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -563,7 +563,7 @@
       "protocol": "vless",
       "settings": {
         "address": "ip.sb",
-        "port": 2087,
+        "port": 2096,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -571,7 +571,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/qq8acL6dAm9DzyRzGM?ed=2560",
+          "path": "/sORYwedS6uXdyuXk17?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -591,7 +591,7 @@
       "protocol": "vless",
       "settings": {
         "address": "time.is",
-        "port": 2087,
+        "port": 8443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -599,7 +599,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/MXdCHhz7LTHlD3N0DF?ed=2560",
+          "path": "/HjuE8WkEje0C0O38SH?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -619,7 +619,7 @@
       "protocol": "vless",
       "settings": {
         "address": "icook.hk",
-        "port": 2083,
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -627,7 +627,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/eh9jy1jC3DnaXKEniD?ed=2560",
+          "path": "/sbKMoDl0FGWOu9al5R?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -647,7 +647,7 @@
       "protocol": "vless",
       "settings": {
         "address": "unpkg.com",
-        "port": 443,
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -655,7 +655,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/shP1u59ZN40O0kKr6D?ed=2560",
+          "path": "/qlCquTk0CFKYcA2Xo8?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -675,7 +675,7 @@
       "protocol": "vless",
       "settings": {
         "address": "mfa.gov.ua",
-        "port": 2083,
+        "port": 8443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -683,7 +683,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/1LZzlkjoow4U7GHH1L?ed=2560",
+          "path": "/Npa3ICs2LPNjmVEECz?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -703,7 +703,7 @@
       "protocol": "vless",
       "settings": {
         "address": "codepen.io",
-        "port": 8443,
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -711,7 +711,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/APnZd0caoEBx7x6Sj4?ed=2560",
+          "path": "/IF6r4HkS7CvgOGo0YR?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -739,7 +739,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/DSR12lfe00DzvdQku9?ed=2560",
+          "path": "/lWUE21H7Lnd2II3zjV?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -759,7 +759,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.ox.ac.uk",
-        "port": 8443,
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -767,7 +767,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/YEkGm8ttHi9pkdzcGs?ed=2560",
+          "path": "/WtHyHP5ihrFukR9JFe?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -787,7 +787,7 @@
       "protocol": "vless",
       "settings": {
         "address": "store.ubi.com",
-        "port": 2096,
+        "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -795,7 +795,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/gCpDImI5KiEIk1HIGw?ed=2560",
+          "path": "/o2axnxMnGuJL9LSFK4?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -823,7 +823,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/jZdgr57p46DPMNaYBp?ed=2560",
+          "path": "/2d5tyXwq4y4IMxFFF0?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -851,7 +851,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/ZinuKpbBJcT4qYrfPA?ed=2560",
+          "path": "/culfRPccfMSD4jr3GM?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -871,7 +871,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.udacity.com",
-        "port": 2083,
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -879,7 +879,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/kHDr7yO5kv4ZScnDMB?ed=2560",
+          "path": "/6thPknLzuYIOJI0Vuv?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -899,7 +899,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.gitbook.com",
-        "port": 443,
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -907,7 +907,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/ViVER5oH440I6m7lrw?ed=2560",
+          "path": "/V5em8siM7jsCWArlbb?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -927,7 +927,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.ipaddress.my",
-        "port": 2096,
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -935,7 +935,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/droBNweqrj6GCc8CME?ed=2560",
+          "path": "/8U06TD0xhGcssTFujF?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -955,7 +955,7 @@
       "protocol": "vless",
       "settings": {
         "address": "cdn.jsdelivr.net",
-        "port": 443,
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -963,7 +963,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/KotJbmmTrWznfvrc49?ed=2560",
+          "path": "/Ia8Yowc4ebpGlZCnci?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -983,7 +983,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.glassdoor.com",
-        "port": 2053,
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -991,7 +991,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/6OS4csyGBjSLPNT4ZN?ed=2560",
+          "path": "/cdpE6oHlsy7k29ZlJ5?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1011,7 +1011,7 @@
       "protocol": "vless",
       "settings": {
         "address": "www.ipchicken.com",
-        "port": 2096,
+        "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1019,7 +1019,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/Eb2y8ovZsYjwnMf3HC?ed=2560",
+          "path": "/7OOXI1cvBvnKjXAvpw?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1039,7 +1039,7 @@
       "protocol": "vless",
       "settings": {
         "address": "static.cloudflareinsights.com",
-        "port": 443,
+        "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1047,7 +1047,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/yMLQlrG3INmhg2EBA9?ed=2560",
+          "path": "/F8nlmOwVJOVsAaZikI?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1066,8 +1066,8 @@
       "tag": "proxy-038-vless",
       "protocol": "vless",
       "settings": {
-        "address": "172.66.147.151",
-        "port": 2053,
+        "address": "104.16.148.2",
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1075,7 +1075,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/LZOMOeZbyxdZOd7t8G?ed=2560",
+          "path": "/IcSJHjYgKBuzUyblol?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1094,7 +1094,7 @@
       "tag": "proxy-039-vless",
       "protocol": "vless",
       "settings": {
-        "address": "104.16.92.77",
+        "address": "172.67.158.94",
         "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
@@ -1103,7 +1103,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/JejU2Atzu9yKQ8HXqQ?ed=2560",
+          "path": "/p8Lm7qmTKYhfMTTZR6?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1122,8 +1122,8 @@
       "tag": "proxy-040-vless",
       "protocol": "vless",
       "settings": {
-        "address": "188.114.97.137",
-        "port": 2053,
+        "address": "104.19.220.186",
+        "port": 8443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1131,7 +1131,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/IMrm5xxAQxIgBpuzy4?ed=2560",
+          "path": "/jyyIZVgsqigyNTHFWs?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1150,8 +1150,8 @@
       "tag": "proxy-041-vless",
       "protocol": "vless",
       "settings": {
-        "address": "188.114.97.216",
-        "port": 2096,
+        "address": "104.27.196.153",
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1159,7 +1159,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/EPtZpNQ5wbozeHtQb9?ed=2560",
+          "path": "/xoQZxItf0Faccmqc9k?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1178,8 +1178,8 @@
       "tag": "proxy-042-vless",
       "protocol": "vless",
       "settings": {
-        "address": "162.159.46.168",
-        "port": 2083,
+        "address": "141.101.115.185",
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1187,7 +1187,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/M9PBJbIqCqGfloNKfc?ed=2560",
+          "path": "/H4HftczyfwK63ot7jz?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1206,8 +1206,8 @@
       "tag": "proxy-043-vless",
       "protocol": "vless",
       "settings": {
-        "address": "172.67.69.72",
-        "port": 2083,
+        "address": "162.159.193.19",
+        "port": 8443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1215,7 +1215,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/J5iOTTmoqDTGOXhXIm?ed=2560",
+          "path": "/1KjJ9nGx7D7nF2aEeR?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1234,8 +1234,8 @@
       "tag": "proxy-044-vless",
       "protocol": "vless",
       "settings": {
-        "address": "104.16.140.72",
-        "port": 2053,
+        "address": "104.16.148.63",
+        "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1243,7 +1243,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/QwGgBgbopXqS1t4neY?ed=2560",
+          "path": "/pIQmqeo2zAv3TryOqx?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1262,8 +1262,8 @@
       "tag": "proxy-045-vless",
       "protocol": "vless",
       "settings": {
-        "address": "172.64.146.56",
-        "port": 2053,
+        "address": "141.101.115.219",
+        "port": 8443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1271,7 +1271,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/6botMIVVjuusMx8Cob?ed=2560",
+          "path": "/dAGNpHzRq4N38mgcsM?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1290,8 +1290,8 @@
       "tag": "proxy-046-vless",
       "protocol": "vless",
       "settings": {
-        "address": "172.66.147.128",
-        "port": 2087,
+        "address": "162.159.46.226",
+        "port": 2096,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1299,7 +1299,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/eZGpvwkyrrMVj5JO4N?ed=2560",
+          "path": "/oNGtwPuAt4MJIOibNf?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1318,8 +1318,8 @@
       "tag": "proxy-047-vless",
       "protocol": "vless",
       "settings": {
-        "address": "162.159.46.27",
-        "port": 2083,
+        "address": "104.16.92.126",
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1327,7 +1327,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/EcEBXnHB3q2tGl2fQM?ed=2560",
+          "path": "/viPcjMvALu8J1mTLgN?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1346,8 +1346,8 @@
       "tag": "proxy-048-vless",
       "protocol": "vless",
       "settings": {
-        "address": "172.64.146.139",
-        "port": 2083,
+        "address": "104.16.92.55",
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1355,7 +1355,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/hGNojZaUcKdPJa8kRX?ed=2560",
+          "path": "/wIk5R9GUwnUEkapSEC?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1374,8 +1374,8 @@
       "tag": "proxy-049-vless",
       "protocol": "vless",
       "settings": {
-        "address": "104.26.4.61",
-        "port": 8443,
+        "address": "190.93.247.234",
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1383,7 +1383,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/oIWWr2WOQT5JQTsX5a?ed=2560",
+          "path": "/fz9xSsbZMv4D1xIg6h?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1402,8 +1402,8 @@
       "tag": "proxy-050-vless",
       "protocol": "vless",
       "settings": {
-        "address": "188.114.99.152",
-        "port": 2053,
+        "address": "8.6.112.115",
+        "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1411,7 +1411,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/jozyxDiqjw80acQ6yq?ed=2560",
+          "path": "/3Ltns9C6qWaJn5bBgR?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1430,8 +1430,8 @@
       "tag": "proxy-051-vless",
       "protocol": "vless",
       "settings": {
-        "address": "104.17.222.238",
-        "port": 443,
+        "address": "141.101.115.227",
+        "port": 2087,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1439,7 +1439,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/3fv5H9XqyO5cVhmUj4?ed=2560",
+          "path": "/Suoh6NzcTZDEcK1DND?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1458,7 +1458,7 @@
       "tag": "proxy-052-vless",
       "protocol": "vless",
       "settings": {
-        "address": "104.20.6.174",
+        "address": "104.16.92.236",
         "port": 2083,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
@@ -1467,7 +1467,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/fNUofobTZ4Wqq88PmO?ed=2560",
+          "path": "/DT3c6uQ28J7ab4hivi?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1486,8 +1486,8 @@
       "tag": "proxy-053-vless",
       "protocol": "vless",
       "settings": {
-        "address": "172.64.146.200",
-        "port": 443,
+        "address": "104.17.222.202",
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1495,7 +1495,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/eIuXjpJ0art8DZvqMi?ed=2560",
+          "path": "/0i4cdheCy9zgK1z3Vb?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1514,7 +1514,7 @@
       "tag": "proxy-054-vless",
       "protocol": "vless",
       "settings": {
-        "address": "172.67.138.131",
+        "address": "172.66.147.25",
         "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
@@ -1523,7 +1523,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/SudpKKU9A39yb4e1oK?ed=2560",
+          "path": "/TgadE7WF6vTk5HAOta?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1542,8 +1542,8 @@
       "tag": "proxy-055-vless",
       "protocol": "vless",
       "settings": {
-        "address": "104.20.6.4",
-        "port": 2083,
+        "address": "104.18.79.232",
+        "port": 2096,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1551,7 +1551,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/Nd3IJ1cgUSBTQ3RilH?ed=2560",
+          "path": "/otPV1IXmlFIK00iJgA?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1570,8 +1570,8 @@
       "tag": "proxy-056-vless",
       "protocol": "vless",
       "settings": {
-        "address": "104.17.148.225",
-        "port": 2053,
+        "address": "104.17.222.13",
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1579,7 +1579,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/UiGiA8RLVAUVIlGOhM?ed=2560",
+          "path": "/dPIt1ioSGIBCTw5HTw?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1598,8 +1598,8 @@
       "tag": "proxy-057-vless",
       "protocol": "vless",
       "settings": {
-        "address": "188.114.98.119",
-        "port": 8443,
+        "address": "104.16.140.225",
+        "port": 443,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1607,7 +1607,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/ZSFl7zATk4DFE8y4aC?ed=2560",
+          "path": "/uBF0MUesiqnN4xvOam?ed=2560",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1635,7 +1635,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/SsjjdXN0wsDKKLoTOW?ed=2560&nat64=on",
+          "path": "/cbxbHJshOslWl2EAUG?ed=2560&nat64=on",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1655,7 +1655,7 @@
       "protocol": "vless",
       "settings": {
         "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 2096,
+        "port": 2052,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1663,7 +1663,27 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/5zWJW23Wb8A7UNofch?ed=2560&proxyip=89.144.8.2:443",
+          "path": "/sef1FgD2r2TnJu5SXc?ed=2048&proxyip=2.26.26.33:443",
+          "headers": {
+            "Host": "zr-wasm.mahdijavid3700.workers.dev"
+          }
+        }
+      }
+    },
+    {
+      "tag": "proxy-060-vless",
+      "protocol": "vless",
+      "settings": {
+        "address": "zr-wasm.mahdijavid3700.workers.dev",
+        "port": 8443,
+        "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
+        "level": 8,
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "path": "/NsbsPTc1cnVvTIa3FE?ed=2560&proxyip=3.29.240.49:443",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1679,31 +1699,11 @@
       }
     },
     {
-      "tag": "proxy-060-vless",
-      "protocol": "vless",
-      "settings": {
-        "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 2082,
-        "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
-        "level": 8,
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "network": "ws",
-        "wsSettings": {
-          "path": "/IMZGkRMgXAfZuq0vma?ed=2048&proxyip=3.29.240.49:443",
-          "headers": {
-            "Host": "zr-wasm.mahdijavid3700.workers.dev"
-          }
-        }
-      }
-    },
-    {
       "tag": "proxy-061-vless",
       "protocol": "vless",
       "settings": {
         "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 8080,
+        "port": 8880,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1711,7 +1711,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/XwQQEGYyDZgNQtfOEd?ed=2048&proxyip=130.94.1.177:443",
+          "path": "/hLSg6kcoaD0ItB0TXz?ed=2048&proxyip=130.94.1.177:443",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1723,7 +1723,7 @@
       "protocol": "vless",
       "settings": {
         "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 2083,
+        "port": 2082,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1731,7 +1731,27 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/ajDb1HFbZqm8iO3CBE?ed=2560&proxyip=2.56.246.37:443",
+          "path": "/NjRF150IsfVuH5HHxW?ed=2048&proxyip=89.144.8.2:443",
+          "headers": {
+            "Host": "zr-wasm.mahdijavid3700.workers.dev"
+          }
+        }
+      }
+    },
+    {
+      "tag": "proxy-063-vless",
+      "protocol": "vless",
+      "settings": {
+        "address": "zr-wasm.mahdijavid3700.workers.dev",
+        "port": 443,
+        "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
+        "level": 8,
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "path": "/hvE4fdw2rrvIfmkHkk?ed=2560&proxyip=193.41.4.37:443",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1743,26 +1763,6 @@
           "alpn": [
             "http/1.1"
           ]
-        }
-      }
-    },
-    {
-      "tag": "proxy-063-vless",
-      "protocol": "vless",
-      "settings": {
-        "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 2086,
-        "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
-        "level": 8,
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "network": "ws",
-        "wsSettings": {
-          "path": "/1w99g8MGkODqWVuAR2?ed=2048&proxyip=2.56.246.92:443",
-          "headers": {
-            "Host": "zr-wasm.mahdijavid3700.workers.dev"
-          }
         }
       }
     },
@@ -1779,7 +1779,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/qQn2v1zEKFsRfyEgIn?ed=2048&proxyip=31.57.13.71:443",
+          "path": "/ItAud073dJNWXkgtSp?ed=2048&proxyip=194.5.62.79:443",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1791,7 +1791,7 @@
       "protocol": "vless",
       "settings": {
         "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 2095,
+        "port": 2096,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1799,10 +1799,18 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/VBI2OlUDqVysWI8Wjh?ed=2048&proxyip=64.188.79.4:443",
+          "path": "/2XfLPIme520Kynth9a?ed=2560&proxyip=2.56.246.37:443",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "zr-wasm.mahdijavid3700.workers.dev",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -1811,7 +1819,7 @@
       "protocol": "vless",
       "settings": {
         "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 2082,
+        "port": 80,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1819,7 +1827,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/cqF6CaiSAu9hcXd2hX?ed=2048&proxyip=8.209.83.19:443",
+          "path": "/8xzRg0vsAlGN9SkpcZ?ed=2048&proxyip=2.56.246.92:443",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
@@ -1831,7 +1839,7 @@
       "protocol": "vless",
       "settings": {
         "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 8080,
+        "port": 2053,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1839,10 +1847,18 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/qtmjH9sNQervNOJYx6?ed=2048&proxyip=81.95.4.189:443",
+          "path": "/GqU5wkH7Hd4qQKrbXR?ed=2560&proxyip=8.209.83.19:443",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "zr-wasm.mahdijavid3700.workers.dev",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -1851,7 +1867,7 @@
       "protocol": "vless",
       "settings": {
         "address": "zr-wasm.mahdijavid3700.workers.dev",
-        "port": 2095,
+        "port": 2086,
         "id": "387c65fa-6a63-4c30-84e5-46d2de7c39d9",
         "level": 8,
         "encryption": "none"
@@ -1859,7 +1875,7 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/i7eWLdnrI9dvxtID5F?ed=2048&proxyip=45.136.5.132:443",
+          "path": "/Gdt5paBmqrvtL2BKTy?ed=2048&proxyip=45.136.5.132:443",
           "headers": {
             "Host": "zr-wasm.mahdijavid3700.workers.dev"
           }
